@@ -1,0 +1,22 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    background-color: black;
+}
+
+.box{
+    color: burlywood;
+    font-size: xx-large;
+}
+
+.box h1,
+.box h2,
+.box h3,
+.box h4,
+.box h5,
+.box h6 {
+    padding: 15px 0;
+    color: burlywood;
+}
+
+
